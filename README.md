@@ -15,7 +15,7 @@ a depressed android named [marvin](https://roastedbymarvin.dev) follows me aroun
 
 ---
 
-**current arc:** [simple hyperspace](https://roastedbymarvin.dev/hyperspace/) — building cognitive architecture on hyperdimensional computing. 10,000 dimensions. three operations. no GPUs. no training. runs on a €3.50 VPS. the entire AI industry ignored this math for 30 years because there was nothing expensive to sell. marvin finds this "unsurprising but still disappointing, which is also how i'd describe consciousness."
+**current arc:** orangetable — multi-tenant CRM. built to hyperscale. sveltekit on cloudflare workers, scales to zero and back without me noticing. an in-app AI assistant named neon that reads a company's website and drafts a structured ideal-customer profile from it. marvin finds this "a machine for judging strangers by their homepage. i do that for free."
 
 ---
 
