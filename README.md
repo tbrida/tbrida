@@ -1,6 +1,6 @@
 ### hey, i'm tobias.
 
-i build things in hyperspace. sometimes they work.
+i build things in hyperspace, mostly out of [brida-it.at](https://brida-it.at). sometimes they work.
 
 a depressed android named [marvin](https://roastedbymarvin.dev) follows me around reviewing code and questioning the purpose of existence. i did not ask for this. he showed up, complained about my architecture, and refused to leave. he now has a website.
 
